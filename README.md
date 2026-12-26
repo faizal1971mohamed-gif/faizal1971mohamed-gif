@@ -37,12 +37,12 @@
 ### 🌟 Full Stack
 | Project | What it does | Demo |
 |---|---|---|
-| [**ecommerce-app**](https://github.com/faizal1971mohamed-gif/ecommerce-app) | Products, cart, orders, admin dashboard | |
-| [**social-feed**](https://github.com/faizal1971mohamed-gif/social-feed) | Posts, likes, comments, real-time updates (WebSockets) | |
-| [**project-dashboard**](https://github.com/faizal1971mohamed-gif/project-dashboard) | Drag-and-drop boards with role-based access | |
-| [**task-manager**](https://github.com/faizal1971mohamed-gif/task-manager) | Priority, due dates, filters, search | |
-| [**full-stack-todo**](https://github.com/faizal1971mohamed-gif/full-stack-todo) | React + Express To-Do with login | |
-| [**image-upload**](https://github.com/faizal1971mohamed-gif/image-upload) | Multer upload with preview and gallery | |
+| [**ecommerce-app**](https://github.com/faizal1971mohamed-gif/ecommerce-app) | Products, cart, orders, admin dashboard | [Live ▶](https://faizal-ecommerce.onrender.com) |
+| [**social-feed**](https://github.com/faizal1971mohamed-gif/social-feed) | Posts, likes, comments, real-time updates (WebSockets) | [Live ▶](https://faizal-social-feed.onrender.com) |
+| [**project-dashboard**](https://github.com/faizal1971mohamed-gif/project-dashboard) | Drag-and-drop boards with role-based access | [Live ▶](https://faizal-project-dashboard.onrender.com) |
+| [**task-manager**](https://github.com/faizal1971mohamed-gif/task-manager) | Priority, due dates, filters, search | [Live ▶](https://faizal-task-manager.onrender.com) |
+| [**full-stack-todo**](https://github.com/faizal1971mohamed-gif/full-stack-todo) | React + Express To-Do with login | [Live ▶](https://faizal-full-stack-todo.onrender.com) |
+| [**image-upload**](https://github.com/faizal1971mohamed-gif/image-upload) | Multer upload with preview and gallery | [Live ▶](https://faizal-image-upload.onrender.com) |
 
 ### 🎨 Front-end
 | Project | What it does | Demo |
@@ -54,9 +54,9 @@
 ### ⚙️ Back-end APIs
 | Project | What it does | Demo |
 |---|---|---|
-| [**todo-api**](https://github.com/faizal1971mohamed-gif/todo-api) | To-Do CRUD with MongoDB | |
-| [**auth-api**](https://github.com/faizal1971mohamed-gif/auth-api) | Register, login, bcrypt, JWT | |
-| [**notes-app-backend**](https://github.com/faizal1971mohamed-gif/notes-app-backend) | JWT-secured notes CRUD | |
+| [**todo-api**](https://github.com/faizal1971mohamed-gif/todo-api) | To-Do CRUD with MongoDB | [Live ▶](https://faizal-todo-api.onrender.com) |
+| [**auth-api**](https://github.com/faizal1971mohamed-gif/auth-api) | Register, login, bcrypt, JWT | [Live ▶](https://faizal-auth-api.onrender.com) |
+| [**notes-app-backend**](https://github.com/faizal1971mohamed-gif/notes-app-backend) | JWT-secured notes CRUD | [Live ▶](https://faizal-notes-app-backend.onrender.com) |
 
 </details>
 
