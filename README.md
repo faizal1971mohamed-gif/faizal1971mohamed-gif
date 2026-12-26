@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Mohamed Faizal - Zoology student learning software development"></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Mohamed Faizal - Vibe Coder and Freelancer"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamed-faizal-674650351"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
