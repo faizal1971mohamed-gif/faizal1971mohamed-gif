@@ -21,13 +21,29 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
 ## Projects
-| Project | What's inside |
-|---|---|
-| [E-Commerce App](https://github.com/faizal1971mohamed-gif/ecommerce-app) | Web app with React, Express and MongoDB |
-| [Social Feed](https://github.com/faizal1971mohamed-gif/social-feed) | Social media feed project |
-| [Project Dashboard](https://github.com/faizal1971mohamed-gif/project-dashboard) | Project management dashboard |
-| [Assignments](https://github.com/faizal1971mohamed-gif/assignments) | Portfolio website, React components, React Blog UI |
-| [Assignment 2](https://github.com/faizal1971mohamed-gif/assignment-2) | To-Do API, Authentication API (JWT), Notes backend |
-| [Assignment 3](https://github.com/faizal1971mohamed-gif/assignment-3) | Full stack To-Do, Image Upload, Task Manager |
+
+### 🌟 Full Stack
+| Project | What it does | Demo |
+|---|---|---|
+| [**ecommerce-app**](https://github.com/faizal1971mohamed-gif/ecommerce-app) | Products, cart, orders, admin dashboard | |
+| [**social-feed**](https://github.com/faizal1971mohamed-gif/social-feed) | Posts, likes, comments, real-time updates (WebSockets) | |
+| [**project-dashboard**](https://github.com/faizal1971mohamed-gif/project-dashboard) | Drag-and-drop boards with role-based access | |
+| [**task-manager**](https://github.com/faizal1971mohamed-gif/task-manager) | Priority, due dates, filters, search | |
+| [**full-stack-todo**](https://github.com/faizal1971mohamed-gif/full-stack-todo) | React + Express To-Do with login | |
+| [**image-upload**](https://github.com/faizal1971mohamed-gif/image-upload) | Multer upload with preview and gallery | |
+
+### 🎨 Front-end
+| Project | What it does | Demo |
+|---|---|---|
+| [**portfolio-website**](https://github.com/faizal1971mohamed-gif/portfolio-website) | Responsive HTML and CSS portfolio | [Live ▶](https://faizal1971mohamed-gif.github.io/portfolio-website/) |
+| [**react-blog-ui**](https://github.com/faizal1971mohamed-gif/react-blog-ui) | Search and category filter | [Live ▶](https://faizal1971mohamed-gif.github.io/react-blog-ui/) |
+| [**react-components-practice**](https://github.com/faizal1971mohamed-gif/react-components-practice) | Five reusable components | [Live ▶](https://faizal1971mohamed-gif.github.io/react-components-practice/) |
+
+### ⚙️ Back-end APIs
+| Project | What it does | Demo |
+|---|---|---|
+| [**todo-api**](https://github.com/faizal1971mohamed-gif/todo-api) | To-Do CRUD with MongoDB | |
+| [**auth-api**](https://github.com/faizal1971mohamed-gif/auth-api) | Register, login, bcrypt, JWT | |
+| [**notes-app-backend**](https://github.com/faizal1971mohamed-gif/notes-app-backend) | JWT-secured notes CRUD | |
 
 <p align="center"><i>Learning by building, one project at a time.</i></p>
