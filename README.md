@@ -22,7 +22,7 @@
 
 ## `> PROJECTS`
 <p align="center">
-<img src="assets/meemee-blooms.svg" width="49%" alt="meemee-blooms">
+<a href="https://faizal1971mohamed-gif.github.io/meemee-blooms-demo/"><img src="assets/meemee-blooms.svg" width="49%" alt="meemee-blooms"></a>
 <a href="https://github.com/faizal1971mohamed-gif/ecommerce-app"><img src="assets/ecommerce-app.svg" width="49%" alt="ecommerce-app"></a>
 <a href="https://github.com/faizal1971mohamed-gif/social-feed"><img src="assets/social-feed.svg" width="49%" alt="social-feed"></a>
 <a href="https://github.com/faizal1971mohamed-gif/project-dashboard"><img src="assets/project-dashboard.svg" width="49%" alt="project-dashboard"></a>
