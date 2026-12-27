@@ -22,13 +22,13 @@
 
 ## `> PROJECTS`
 <p align="center">
+<img src="assets/meemee-blooms.svg" width="49%" alt="meemee-blooms">
 <a href="https://github.com/faizal1971mohamed-gif/ecommerce-app"><img src="assets/ecommerce-app.svg" width="49%" alt="ecommerce-app"></a>
 <a href="https://github.com/faizal1971mohamed-gif/social-feed"><img src="assets/social-feed.svg" width="49%" alt="social-feed"></a>
 <a href="https://github.com/faizal1971mohamed-gif/project-dashboard"><img src="assets/project-dashboard.svg" width="49%" alt="project-dashboard"></a>
 <a href="https://github.com/faizal1971mohamed-gif/task-manager"><img src="assets/task-manager.svg" width="49%" alt="task-manager"></a>
 <a href="https://github.com/faizal1971mohamed-gif/portfolio-website"><img src="assets/portfolio-website.svg" width="49%" alt="portfolio-website"></a>
 <a href="https://github.com/faizal1971mohamed-gif/react-blog-ui"><img src="assets/react-blog-ui.svg" width="49%" alt="react-blog-ui"></a>
-<img src="assets/meemee-blooms.svg" width="49%" alt="meemee-blooms">
 </p>
 
 <details>
