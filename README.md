@@ -31,7 +31,7 @@
 </p>
 
 <details>
-<summary><b>All 12 projects</b></summary>
+<summary><b>All 13 projects</b></summary>
 
 
 ### 🌟 Full Stack
@@ -43,6 +43,7 @@
 | [**task-manager**](https://github.com/faizal1971mohamed-gif/task-manager) | Priority, due dates, filters, search |
 | [**full-stack-todo**](https://github.com/faizal1971mohamed-gif/full-stack-todo) | React + Express To-Do with login |
 | [**image-upload**](https://github.com/faizal1971mohamed-gif/image-upload) | Multer upload with preview and gallery |
+| **meemee-blooms** 🔒 | Flower store with owner admin panel (JavaScript, Firebase) |
 
 ### 🎨 Front-end
 | Project | What it does | Demo |
